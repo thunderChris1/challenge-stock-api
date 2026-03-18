@@ -102,6 +102,14 @@ curl --request GET \
 
 ---
 
+## Pruebas Unitarias
+Para la ejecución de las pruebas unitaria ejecutar el comando 
+
+```bash
+  mvn test
+```
+---
+
 ## Notas
 
 - El endpoint de disminución valida que exista stock suficiente.
