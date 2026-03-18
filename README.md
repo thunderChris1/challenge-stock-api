@@ -38,8 +38,8 @@ docker compose version
 ### 1. Clonar repositorio
 
 ```bash
-git clone https://github.com/thunderChris1/challenge-stock.git
-cd stock
+git clone https://github.com/thunderChris1/challenge-stock-api.git
+cd challenge-stock-api
 ```
 
 ### 2. Ejecutar con Docker Compose
