@@ -1,0 +1,2 @@
+CREATE SCHEMA IF NOT EXISTS stock AUTHORIZATION stockuser;
+GRANT ALL ON SCHEMA stock TO stockuser;
